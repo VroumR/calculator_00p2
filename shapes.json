@@ -1,0 +1,13 @@
+[
+    {
+        "id": 1,
+        "shape_type": "square",
+        "side": 5
+    },
+    {
+        "id": 2,
+        "shape_type": "rectangle",
+        "width": 4,
+        "height": 5
+    }
+]
