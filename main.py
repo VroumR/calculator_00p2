@@ -5,6 +5,8 @@ from circle import Circle
 from triangle import Triangle
 from hexagon import Hexagon
 
+#GITHUB https://github.com/VroumR/calculator_00p2.git
+
 manager = ShapeManager()
 
 
